@@ -28,7 +28,7 @@
  ----------------------------------------------------------------------
 */
 
-define ('PLUGIN_ACTUALTIME_VERSION', '2.0);
+define ('PLUGIN_ACTUALTIME_VERSION', '2.0');
 
 // Minimal GLPI version, inclusive
 define("PLUGIN_ACTUALTIME_MIN_GLPI", "9.5.0");
